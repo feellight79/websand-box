@@ -59,7 +59,6 @@ export function ForkSandboxComponent() {
     <main className="w-full h-full flex items-center justify-center">
       <div className="w-[90vw] dark:bg-[rgb(0,0,0)] shadow-2xl bg-gray-100 max-w-lg p-6 h-max-content rounded-lgz border-l-4">
         <h2 className="text-2xl text-gray-800 font-semibold dark:text-gray-300 flex justify-center gap-1 items-center m-2">
-          <span className="text-3xl ">LOGO</span>
           Fork Sandbox
         </h2>
         {data?.error && <Alert severity="error">{data?.data.toString()}</Alert>}
@@ -81,7 +80,7 @@ export function ForkSandboxComponent() {
           <input type="hidden" name="owner_username" value={params.username} />
           <input type="hidden" name="project" value={params.project} />
           <div className="flex justify-end pr-10 p-2">
-            <button className="bg-gray-600 text-gray-100 rounded-full px-2 w-20 py-1">Fork</button>
+            <button className="bg-blue-600 text-gray-100 rounded-full px-2 w-20 py-1">Fork</button>
           </div>
         </Form>
       </div>
